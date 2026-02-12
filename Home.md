@@ -6,7 +6,10 @@ A digital library management system that enables students and staff to browse, b
 
 ## Quick Links
 
-- WIP
+- [Project Architecture](Project-Architecture)
+- [Backend Documentation](Backend-Documentation)
+- [Frontend Documentation](Frontend-Documentation)
+- [API Reference](API-Reference)
 
 ## Technology Stack
 
