@@ -1,0 +1,1 @@
+This page will describe the planned implementation of routing configuration, JWT filtering, CORS setup, and request/response handling
