@@ -35,17 +35,18 @@ A digital library management system that enables students, staff and admins to b
 - **Containerisation:** Docker
 
 ### Milestones
-- [ ] Project setup and architecture design
-- [ ] User Service implementation
-- [ ] Book Service implementation
-- [ ] Borrowing Service implementation
-- [ ] Notification Service implementation
-- [ ] Frontend core components
-- [ ] API integration
-- [ ] Authentication & authorisation
-- [ ] Testing and bug fixes
+- [x] Project setup and architecture design
+- [x] User Service implementation
+- [x] Book Service implementation
+- [x] Borrowing Service implementation
+- [x] Notification Service implementation
+- [x] Search Service implementation
+- [x] Frontend core components
+- [x] API integration
+- [x] Authentication & authorisation
+- [x] Testing and bug fixes
 - [ ] Deployment
 
 ---
 
-_Last Updated: 12/02/2025_
+_Last Updated: 15/04/2025_
