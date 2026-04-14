@@ -1,0 +1,1 @@
+Event storming session details and screenshots.
