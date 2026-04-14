@@ -1,0 +1,1 @@
+A table like "Diagram | Version | Date | Changes" with the diagram versioning.
