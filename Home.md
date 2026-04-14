@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A digital library management system that enables students and staff to browse, borrow, and manage books and academic resources online. Built using a modern microservices architecture with React frontend and Spring Boot backend services.
+A digital library management system that enables students, staff and admins to browse, borrow, and manage books and academic resources online. Built using a modern microservices architecture with React frontend and Spring Boot backend services.
 
 ## Quick Links
 
@@ -24,16 +24,15 @@ A digital library management system that enables students and staff to browse, b
 ### Backend
 - **Framework:** Spring Boot 
 - **Security:** Spring Security + JWT
-- **Database:** PostgreSQL
+- **Database:** PostgreSQL via Supabase
 - **ORM:** Spring Data JPA
 - **API Gateway:** Spring Cloud Gateway
-- **Message Broker:** (TBD
+- **Message Broker:** RabbitMQ
 - **API Documentation:** Springdoc OpenAPI (Swagger)
 
 ### DevOps
 - **Version Control:** Git & GitHub
 - **Containerisation:** Docker
-- **CI/CD:** GitHub Actions
 
 ### Milestones
 - [ ] Project setup and architecture design
