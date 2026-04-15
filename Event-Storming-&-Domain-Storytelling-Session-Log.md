@@ -2,7 +2,7 @@
 
 | Detail | Info |
 |---|---|
-| **Date** | [INSERT DATE] |
+| **Date** | April 6th |
 | **Duration** | 3 hours |
 | **Location** | Remote (Miro board) |
 | **Participants** | Fionn O'Sullivan, Oisín Dermot Kelly, Conor Hayes, Rian Quinn |
@@ -48,9 +48,9 @@ Covers Borrow Book, Return Book, Renew Book, and Overdue Detection. Key policies
 
 | # | Hotspot | Resolution |
 |---|---|---|
-| 1 | **Concurrent Borrow**: Two users could borrow the last copy simultaneously, both passing the availability check. | Added `version` field to Book entity for optimistic locking. Second concurrent request receives a conflict error. |
+| 1 | **Concurrent Borrow**: Two users could borrow the last copy simultaneously, both passing the availability check. | Added the `version` field to Book entity for optimistic locking. Second concurrent request receives a conflict error. |
 | 2 | **Notification Cancellation on Renewal**: Original notification schedules remained tied to old due date after renewal. | On `BookRenewed` event, cancel all pending NotificationSchedules for that recordId and create new ones based on the updated due date. Added `cancel()` method and `cancelledAt` field. |
-| 3 | **Grace Period for Fines**: Fines applied immediately even if only one day late. | Updated INV-B2: fine only if `returnDate > dueDate + 1 day`. Grace period implemented as a configurable constant in FineCalculationService. |
+| 3 | **Grace Period for Fines**: Fines applied immediately even if only one day late. | Updated INV-B2: fine only if `returnDate > dueDate + 1 day`. Grace period implemented as a configurable constant in FineCalculationService, able to be update in our configuration server. |
 | 4 | **Soft Delete vs Hard Delete**: Hard deleting a book would break historical borrow record references. | Book removal sets `status = REMOVED` (soft delete). Ubiquitous language updated from "delete" to "remove from catalogue." |
 | 5 | **Token Revocation on Deactivation**: Deactivating a user didn't invalidate their active JWT tokens. | `deactivate()` now calls `revokeAllByUserId()` in the same transaction. Explicit policy added to AuthenticationService. |
 | 6 | **Max Concurrent Borrows**: No limit on simultaneous borrows per user. | Added INV-B9: max 5 active borrow records per user (configurable). BorrowingService checks active borrow count before creating a new record. |
