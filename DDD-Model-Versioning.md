@@ -9,7 +9,7 @@ All UML tactical models for the E-Library system are stored in the `docs/diagram
 ## Version History
 
 | Bounded Context | Version | Changes | Diagram File |
-|---|---|---|---|---|
+|---|---|---|---|
 | Borrowing Context | v1 | Initial tactical design: BorrowRecord aggregate root, Fine, RenewalRecord entities, BorrowStatus value object, FineCalculationService, BorrowRecordRepository, 5 domain events, invariants INV-B1 through INV-B8 | [Borrowing Context](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/diagrams/Borrowing%20Context%20UML.png) |
 | Borrowing Context | v2 | Added INV-B9 (max 5 concurrent borrows per user). Modified INV-B2 to include 1-day grace period for fines (Delta 3, Delta 6) | [Borrowing Context V2](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/diagrams/Borrowing%20Context%20UML%20V2.png) |
 | User & Authentication Context | v1 | Initial tactical design: User aggregate root, AuthToken entity, UserRole value object, AuthenticationService, UserRepository, AuthTokenRepository, 3 domain events, invariants INV-U1 through INV-U6 | [User & Authentication Context](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/diagrams/User%20%26%20Authentication%20Context%20UML.png) |
