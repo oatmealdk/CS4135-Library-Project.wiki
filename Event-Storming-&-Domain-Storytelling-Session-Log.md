@@ -33,14 +33,16 @@ Covers Registration, Login, and Token Validation. Key policies include email uni
 
 Covers Add Book, Update Book, and Remove Book from Catalogue. Key policies include ISBN uniqueness (INV-C3), totalCopies >= 1 (INV-C4), and checking the Borrowing context for active borrows before removal (INV-C2).
 
-<!-- Add screenshot: Admin Book Management Miro board flow (page 65 of report) -->
+![Admin Book Management Flow](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/event-storming/Admin%20Book%20Management%20domain%20flows.jpg)
 
 ### Borrowing Flow
 
 Covers Borrow Book, Return Book, Renew Book, and Overdue Detection. Key policies include availability check (INV-B1), max concurrent borrows (INV-B9), grace period for fines (INV-B2), renewal cap (INV-B3), and valid status transitions (INV-B5).
 
-<!-- Add screenshot: Borrowing Miro board flow — borrow and return rows (page 66 of report) -->
-<!-- Add screenshot: Borrowing Miro board flow — renew and overdue rows (page 67 of report) -->
+![Borrow Book Flow](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/event-storming/Borrow%20Book%20domain%20flow.png)
+![Renew Book Flow](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/event-storming/Renew%20Book%20domain%20flow.png)
+![Return Book Flow](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/event-storming/Return%20Book%20domain%20flow.png)
+![Check overdue records flow](https://github.com/oatmealdk/CS4135-Library-Project/blob/main/docs/event-storming/Check%20overdue%20records%20domain%20flow.png)
 
 ## Hotspots & Resolutions
 
