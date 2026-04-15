@@ -16,8 +16,8 @@ A digital library management system that enables students, staff and admins to b
 - [Bounded Context Ownership](Bounded-Context-Ownership)
 - [Ubiquitous Language](Ubiquitous-Language)
 - [DDD Model Versioning](DDD-Model-Versioning)
-- [Event Storming & Domain Storytelling Session Log](Event-Storming-and-Domain-Storytelling-Session-Log)
-- [Resilience & Infrastructure](Resilience-and-Infrastructure)
+- [Event Storming & Domain Storytelling Session Log](https://github.com/oatmealdk/CS4135-Library-Project/wiki/Event-Storming-&-Domain-Storytelling-Session-Log)
+- [Resilience & Infrastructure](https://github.com/oatmealdk/CS4135-Library-Project/wiki/Resilience-&-Infrastructure)
 
 ## Technology Stack
 
