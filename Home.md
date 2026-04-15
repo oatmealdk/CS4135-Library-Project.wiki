@@ -9,32 +9,42 @@ A digital library management system that enables students, staff and admins to b
 - [Project Architecture](Project-Architecture)
 - [Backend Documentation](Backend-Documentation)
 - [Frontend Documentation](Frontend-Documentation)
+
+**Note:** The above pages will be filled correctly for Assignment 5. Based on the requirements for Assignment 3, the below pages are filled.
+ 
 - [API Reference](API-Reference)
+- [Bounded Context Ownership](Bounded-Context-Ownership)
+- [Ubiquitous Language](Ubiquitous-Language)
+- [DDD Model Versioning](DDD-Model-Versioning)
+- [Event Storming & Domain Storytelling Session Log](Event-Storming-and-Domain-Storytelling-Session-Log)
+- [Resilience & Infrastructure](Resilience-and-Infrastructure)
 
 ## Technology Stack
 
 ### Frontend
-- **Framework:** React 
-- **State Management:** Redux Toolkit
-- **Routing:** React Router 
+- **Framework:** React
+- **Routing:** React Router
 - **HTTP Client:** Axios
-- **UI Framework:** (TBD
-- **Build Tool:** (TBD)
+- **State Management:** React local/component state
 
 ### Backend
-- **Framework:** Spring Boot 
+- **Framework:** Spring Boot
 - **Security:** Spring Security + JWT
-- **Database:** PostgreSQL via Supabase
+- **Database:** PostgreSQL
 - **ORM:** Spring Data JPA
 - **API Gateway:** Spring Cloud Gateway
 - **Message Broker:** RabbitMQ
-- **API Documentation:** Springdoc OpenAPI (Swagger)
+- **Service Discovery:** Netflix Eureka
+- **Centralized Configuration:** Spring Cloud Config Server
+- **Resilience:** Resilience4j
 
 ### DevOps
+
 - **Version Control:** Git & GitHub
 - **Containerisation:** Docker
 
 ### Milestones
+
 - [x] Project setup and architecture design
 - [x] User Service implementation
 - [x] Book Service implementation
@@ -49,4 +59,4 @@ A digital library management system that enables students, staff and admins to b
 
 ---
 
-_Last Updated: 15/04/2025_
+_Last Updated: 15/04/2026_
