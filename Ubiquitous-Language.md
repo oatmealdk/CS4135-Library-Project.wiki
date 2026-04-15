@@ -27,4 +27,4 @@ The following terms were added or refined during the event storming and domain s
 | Delta 7 | "Session Expired" | "Token Expired" | System is stateless with no server-side sessions; authentication is purely JWT-based (from Domain Story 4) |
 | Delta 8 | "Delete book" | "Remove from Catalogue" | Implementation is a soft delete; "delete" is misleading (from Domain Story 6) |
 | Delta 9 | "Browse" / "Search" used interchangeably | "Search" = filtered query; "Browse" = full unfiltered catalogue | Removes ambiguity in API naming, UI labels, and documentation (from Domain Story 8) |
-| — | — | Fine definition updated | Added reference to 1-day grace period following Hotspot 3 resolution |
+| Delta 3 | — | Fine definition updated | Added reference to 1-day grace period following Hotspot 3 resolution |
