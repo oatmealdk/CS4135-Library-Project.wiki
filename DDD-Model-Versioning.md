@@ -1,5 +1,3 @@
-# DDD Model Versioning
-
 ## Overview
 
 All UML tactical models for the E-Library system are stored in the `docs/diagrams/` directory of the repository. Changes to the models are tracked through Git commit history, enabling full traceability and the ability to roll back to any previous version if we were required to. Below is the context map which demonstrates the communication between all contexts included in our model.
