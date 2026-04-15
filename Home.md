@@ -10,7 +10,7 @@ A digital library management system that enables students, staff and admins to b
 - [Backend Documentation](Backend-Documentation)
 - [Frontend Documentation](Frontend-Documentation)
 
-**Note:** The above pages will be filled correctly for Assignment 5. Based on the requirements for Assignment 3, the below pages are filled.
+**Note:** The above pages will be filled correctly for Assignment 5, along with the backend documentation for each microservice. Based on the requirements for Assignment 3, the below pages are filled.
  
 - [API Reference](API-Reference)
 - [Bounded Context Ownership](Bounded-Context-Ownership)
