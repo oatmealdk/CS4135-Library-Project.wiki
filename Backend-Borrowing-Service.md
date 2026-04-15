@@ -1,1 +1,1 @@
-This page will describe the planned implementation of Book borrowing workflow, return processing, fine calculation, and borrowing history management.
+For the fifth assignment on documentation, this page will describe the planned implementation of Book borrowing workflow, return processing, fine calculation, and borrowing history management.
