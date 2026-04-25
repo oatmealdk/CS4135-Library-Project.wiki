@@ -80,7 +80,7 @@ Provide clearer secure configuration guidance (including JWT secret requirements
 
 ---
 
-## 6.2.6 Frontend Test Coverage
+## Frontend Test Coverage
 
 ### Recommendation
 
