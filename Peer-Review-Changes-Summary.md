@@ -119,4 +119,5 @@ Add meaningful frontend test coverage for core user-facing flows (especially bor
 
 - The team intentionally separated:
   - **Implemented improvements** (OpenAPI, frontend tests, env template/security guidance),
-  - from **documented architectural limitations** (transactional outbox and thin search-service rationale) that are acknowledged and justified within prototype constraints, in accordance with what was recommended for each individual piece of feedback within the reviewing group's document.
+  - from **documented architectural limitations** (transactional outbox and thin search-service rationale) that are acknowledged and justified within prototype constraints.
+- This was done in accordance with what was recommended for each individual piece of feedback within the reviewing group's document.
