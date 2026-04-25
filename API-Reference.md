@@ -15,6 +15,21 @@ Quick reference for HTTP API endpoints. In production-style use, clients call th
 
 ---
 
+## Interactive API Docs (OpenAPI / Swagger)
+
+OpenAPI documentation is now enabled for each business service using SpringDoc.
+
+- User service: `http://localhost:8081/swagger-ui.html` (`/v3/api-docs`)
+- Borrowing service: `http://localhost:8082/swagger-ui.html` (`/v3/api-docs`)
+- Book service: `http://localhost:8083/swagger-ui.html` (`/v3/api-docs`)
+- Notification service: `http://localhost:8084/swagger-ui.html` (`/v3/api-docs`)
+- Search service: `http://localhost:8085/swagger-ui.html` (`/v3/api-docs`)
+
+These pages provide live request/response schemas and let reviewers execute endpoints directly from the browser.  
+When running through the API Gateway, use the same endpoint paths under `http://localhost:8080`.
+
+---
+
 ## Endpoint table for all important endpoints
 
 | Method | Path | Service | Description |
