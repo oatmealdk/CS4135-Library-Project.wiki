@@ -1,4 +1,3 @@
-# Peer Review Remediation Summary
 This page documents how the team addressed each recommendation from the peer-review feedback. It includes which items were implemented in code and then which items were documented as known limitations for this coursework scope (we considered the feedback itself when making this choice, as some recommendations called our current implementations appropriate for a university protoyype, but to explicitly highlight scope for future improvement).
 
 ## Potential Data Inconsistency Risk (No Transactional Outbox Pattern)
